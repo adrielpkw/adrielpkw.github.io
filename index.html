@@ -1,925 +1,268 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adriel Peh Kim Wei's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" type="image/jpg" href="assets\favicon.png" />
-
-    <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-        rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
-        integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
-        crossorigin="anonymous"></script>
-    <script src="https://kit.fontawesome.com/852ba46f29.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.7/dist/iconify-icon.min.js"></script>
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peh Kim Wei | Senior Full Stack Engineer</title>
+<meta name="description" content="Peh Kim Wei, Senior Full Stack Engineer at Hitachi eBworx. Java, Spring and React Native for insurance and financial applications.">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="icon" type="image/svg+xml" href="assets/logo-favicon.svg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+/* Set the theme before first paint so there is no light/dark flash. */
+(function () {
+  try {
+    var saved = localStorage.getItem('theme');
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+/* Optional: URL of a chat endpoint (see README). Leave empty to use built-in answers. */
+window.CHAT_ENDPOINT = "";
+</script>
 </head>
-<style>
-    body {
-        overflow-x: hidden;
-    }
-
-    .carousel-indicators [data-bs-target] {
-        width: 10px;
-        height: 10px;
-        border-radius: 100%;
-        background-color: black !important;
-    }
-
-    .carousel-indicators {
-        bottom: -50px;
-    }
-</style>
-
 <body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-
-
-
-    <div class="navbar">
-        <img src="assets\logo.png" alt="" style="width: 100px;">
+<header class="wrap top">
+  <a class="brand" href="#top"><svg class="brand-mark" viewBox="30 28 414 468" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M436 138 L307 211 L147 36 L39 488 L302 295 L425 395 L337 256 Z M180 171 L254 235 L153 298 Z"/></svg><span>Peh Kim Wei</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work" data-i18n="nav_exp">Experience</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="zh" lang="zh">中文</button>
+      <button type="button" data-lang="ms" lang="ms">BM</button>
+      <button type="button" data-lang="ja" lang="ja">日本語</button>
     </div>
-
-    <div class="container-fluid" style=" padding: 0px;">
-        <div class="row area">
-            <div class="col-xl-12 " style=" background-color: white; ">
-                <h1 class="introtxt context" data-aos="zoom-in">Hey there! <br>I am Adriel Peh Kim Wei, <br>a <span
-                        class="auto-type "></span></h1>
-
-                <script>
-                    var typed = new Typed('.auto-type', {
-                        strings: ['Web Developer', 'Software Developer', 'Senior Full Stack Engineer'],
-                        typeSpeed: 100,
-                        backSpeed: 40,
-                        loop: true
-                    });
-
-                </script>
-                <ul class="circles">
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
-
-            </div>
-
-        </div>
-
-
-        <div class="container-fluid d-flex text-center con">
-            <div class="row">
-                <h1 data-aos="zoom-in" class="title">
-                    PROJECTS</h1>
-                <p class="sub-text" data-aos="fade-up">click or tap on the image to enlarge the image.</p>
-                <div class="row carorow" data-aos="fade-left">
-                    <div class="col-xl-6 ">
-                        <h2 class="projtitle">
-                            LF Creative</h2>
-                        <p class="detail">A website with custom animations and embeded videos. <br>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-bootstrap"></i>
-                            </div>
-                            <div class="col-4">
-                                Anime.JS
-                            </div>
-                            <div class="col-4">
-                                CMS
-                            </div>
-                        </div>
-
-                        <a href="https://www.lfcreative.com.my/" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa-solid fa-link"></i></a>
-
-                        </p>
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel1" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets/portfolio/LFC/1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets/portfolio/LFC/1.jpg" class="d-block w-100 " alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets/portfolio/LFC/2.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets/portfolio/LFC/2.jpg" class="d-block w-100" alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets/portfolio/LFC/3.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets/portfolio/LFC/3.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets/portfolio/LFC/4.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets/portfolio/LFC/4.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="row carorow" data-aos="fade-right">
-                    <div class="col-xl-5 caro">
-
-                        <div id="Carousel2" class="carousel slide" data-bs-ride="carousel">
-                            <!-- Carousel indicators -->
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\SAPO\1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\SAPO\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Text Area Difference Checker
-                        </h2>
-                        <p class="detail">Allow seller to upload their excel file data to compare the differences in
-                            customer's SAPO tracking.</p>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="row carorow" data-aos="fade-left">
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Lighthouse Berhad</h2>
-                        <p class="detail">
-                            A website that can switch the language that is displayed
-                        </p>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-bootstrap"></i>
-                            </div>
-                            <div class="col-4">
-                                AOS
-                            </div>
-                            <div class="col-4">
-                                CMS
-                            </div>
-                        </div>
-
-                        <a href="https://lighthouse.coop.my/" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa-solid fa-link"></i></a>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel3" class="carousel slide" data-bs-ride="carousel">
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\LIGHT\1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\LIGHT\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\LIGHT\2.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\LIGHT\2.jpg" class="d-block w-100" alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\LIGHT\3.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\LIGHT\3.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="row carorow" data-aos="fade-right">
-                    <div class="col-xl-5 caro">
-
-                        <div id="Carousel4" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\SREENE\1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\SREENE\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\SREENE\2.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\SREENE\2.jpg" class="d-block w-100"
-                                            alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\SREENE\3.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\SREENE\3.jpg" class="d-block w-100"
-                                            alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Sreenevasan
-                        </h2>
-                        <p class="detail">A website developed for Dato' Ambiga Sreenevasan's firm </p>
-
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-bootstrap"></i>
-                            </div>
-                            <div class="col-4">
-                                AOS
-                            </div>
-                            <div class="col-4">
-                                CMS
-                            </div>
-                        </div>
-                        <a href="http://sreenevasan.com/" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa-solid fa-link"></i></a>
-
-                    </div>
-                </div>
-
-                <div class="row carorow" data-aos="fade-left">
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">
-                            WebPress</h2>
-                        <p class="detail">A bilingual website to showcase their offered service.
-
-                        </p>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-bootstrap"></i>
-                            </div>
-                            <div class="col-4">
-                                AOS
-                            </div>
-                            <div class="col-4">
-                                CMS
-                            </div>
-                        </div>
-                        <a href="https://webpress.com.my/" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa-solid fa-link"></i></a>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel5" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\WEBPRESS\1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WEBPRESS\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\WEBPRESS\2.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WEBPRESS\2.jpg" class="d-block w-100"
-                                            alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\WEBPRESS\3.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WEBPRESS\3.jpg" class="d-block w-100"
-                                            alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="row carorow" data-aos="fade-right">
-                    <div class="col-xl-5 caro">
-
-                        <div id="Carousel6" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\CHATBOT\1.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CHATBOT\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CHATBOT\2.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CHATBOT\2.jpg" class="d-block w-100"
-                                            alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CHATBOT\3.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CHATBOT\3.jpg" class="d-block w-100"
-                                            alt="Slide 3"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CHATBOT\4.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CHATBOT\4.jpg" class="d-block w-100"
-                                            alt="Slide 3"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CHATBOT\5.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CHATBOT\5.jpg" class="d-block w-100"
-                                            alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Enhanced Airbnb Chatbot</h2>
-                        <p class="detail">A multilingual chatbot is developed with the use of Python, then connecting to
-                            the website to a RESTful API (Flask) for sending and retrieving responses from the trained
-                            models.
-
-                        </p>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-bootstrap"></i>
-                            </div>
-                            <div class="col-4">
-                                <i><iconify-icon icon="simple-icons:spacy"></iconify-icon></i>
-                            </div>
-                            <div class="col-4">
-                                <i><iconify-icon icon="logos:flask"></iconify-icon></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-python"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-square-js"></i>
-                            </div>
-                        </div>
-
-                        <a href="https://github.com/adrielpkw/airbnbchatbot" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa fa-github"></i></a>
-
-                    </div>
-                </div>
-                <!-- <div class="row carorow" data-aos="fade-left">
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Waterful Website
-                        </h2>
-                        <p class="detail">This website is developed to raise awareness on water resource and connect
-                            donors to related donation websites.</p>
-                        <div class="row detail2">
-                            <div class="col-4">
-                                <i class="fa-brands fa-html5"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-php"></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-css3-alt"></i>
-                            </div>
-
-                        </div>
-                        <a href="https://adrielpkw.github.io/Waterful-Website/" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa-solid fa-link"></i></a>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel7" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <!-- <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\WATER\1.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WATER\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\WATER\2.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WATER\2.jpg" class="d-block w-100" alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\WATER\3.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WATER\3.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\WATER\4.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\WATER\4.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                            </div>
-
-
-                        </div> -->
-
-                    <!-- </div>
-                </div> -->
-                <!-- <div class="row carorow" data-aos="fade-right">
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel8" class="carousel slide" data-bs-ride="carousel">
-
-
-                            <!-- Wrapper for carousel items -->
-                            <!-- <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\CALC\1.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CALC\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CALC\2.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CALC\2.jpg" class="d-block w-100" alt="Slide 2"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CALC\3.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CALC\3.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-                                <div class="carousel-item">
-                                    <a href="assets\portfolio\CALC\4.png" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\CALC\4.jpg" class="d-block w-100" alt="Slide 3"></a>
-                                </div>
-
-
-                            </div> -->
-
-
-                        <!-- </div> -->
-
-                    <!-- </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Health Calculator</h2>
-                        <p class="detail">Health Calculator calculates BMI, navy fat body percentage and lean body mass.
-                        </p>
-
-                        <div class="row detail2">
-                            <div class="col-4" style="justify-content: flex-end;
-                            display: flex;">
-                                <i><iconify-icon icon="simple-icons:scala"></iconify-icon></i>
-                            </div>
-                            <div class="col-4">
-                                <i class="fa-brands fa-java"></i>
-                            </div>
-
-                        </div>
-                        <a href="https://github.com/adrielpkw/Health-Calculator" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa fa-github"></i></a>
-                    </div> -->
-                <!-- </div> -->
-                <!-- <div class="row carorow" data-aos="fade-left">
-                    <div class="col-xl-6">
-                        <h2 class="projtitle">Mastermind Game</h2>
-                        <p class="detail">This project is created using Python. Guess a pattern with colours with the
-                            given chances and try to win!
-                        </p>
-                        <div class="row detail2" style="  justify-content: center;
-                        display: flex;">
-                            <div class="col-12">
-                                <i class="fa-brands fa-python"></i>
-                            </div>
-
-                        </div>
-                        <a href="https://github.com/adrielpkw/Mastermind-Python-Game" target="_blank"
-                            style="text-decoration: none; font-size: 35px;"><i class="fa fa-github"></i></a>
-
-                    </div>
-                    <div class="col-xl-1"></div>
-                    <div class="col-xl-5 caro">
-                        <div id="Carousel9" class="carousel slide" data-bs-ride="carousel">
-                            <!-- Carousel indicators -->
-                            <!-- Wrapper for carousel items -->
-                            <!-- <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <a href="assets\portfolio\MASTERMIND\1.jpg" data-toggle="lightbox"
-                                        data-gallery="example-gallery">
-                                        <img src="assets\portfolio\MASTERMIND\1.jpg" class="d-block w-100 img-fluid"
-                                            alt="Slide 1"></a>
-                                </div>
-
-                            </div>
-
-
-                        </div> -->
-
-                    </div>
-                </div> -->
-            </div>
-
-
-        </div>
-        <!-- ======= Resume Section ======= -->
-        <section id="resume" class="resume">
-            <div class="container-fluid con2" style="background-color: white;     ">
-
-                <div class="title">
-                    <h1 data-aos="zoom-in">RESUME</h1>
-                </div>
-                <p data-aos="fade-up" style="text-align: center;">Below is a simple resume of mine for a quick look. For
-                    the full resume with recommendations, click on the button below to download.
-                </p>
-
-                <a data-aos="fade-down" href="assets\resume\resume.pdf" download="test" style="  text-decoration: none; display: flex; align-items: center;
-                    justify-content: center;">
-                    <button class="glow-on-hover">Download Resume <i class="fa-solid fa-download"></i></button>
-                </a>
-
-
-
-
-                <div class="row">
-                    <div class="col-lg-6" data-aos="fade-up">
-                        <h3 class="resume-title">Summary</h3>
-                        <div class="resume-item pb-0">
-                            <h4>Peh Kim Wei</h4>
-                            <p><em>I am a hard-working person that is also willing to learn new skills to expand my
-                                    skill set. Ready to take criticism and also adapt to necessary changes. Easy to
-                                    communicate and also work well with others. As a passionate and creative individual,
-                                    I look forward to facing new challenges in my field.</em></p>
-                            <ul>
-                                <li>Bandar Puchong Jaya, Puchong, Selangor</li>
-                                <li>+6011-12398198</li>
-                                <li>adrielpkw19@gmail.com</li>
-                                <a href="http://www.linkedin.com/in/peh-kim-wei-bb94a3228" target="_blank"
-                                    style="text-decoration: none;     padding: 0px 10px;">
-                                    <i class="fa fa-linkedin"></i>
-                                </a>
-                                <a href="https://github.com/adrielpkw" target="_blank"
-                                    style="text-decoration: none;      padding: 0px 10px;">
-                                    <i class="fa fa-github"></i>
-                                </a>
-                            </ul>
-                        </div>
-
-                        <h3 class="resume-title">Education</h3>
-                        <div class="resume-item">
-                            <h4>Bachelor of Science in Computer Science (Honours)</h4>
-                            <h5>2020 - 2023</h5>
-                            <p><em>Sunway University (Lancaster University), Petaling Jaya</em></p>
-                            <p>CGPA: 3.71 (First Class)</p>
-                        </div>
-                        <div class="resume-item">
-                            <h4>Foundation in Science and Technology</h4>
-                            <h5>2019 - 2020</h5>
-                            <p><em>Sunway College, Petaling Jaya</em></p>
-                            <p>CGPA: 3.69</p>
-                        </div>
-                        <h3 class="resume-title">Awards</h3>
-                        <div class="resume-item">
-                            <h4>Jeffrey Cheah Advance and Continuing Excellence (ACE) Scholarship
-                            </h4>
-                            <h5>2020 - 2022</h5>
-                        </div>
-                        <div class="resume-item">
-                            <h4>Jeffrey Cheah Entrance Scholarship </h4>
-                            <h5>2019 - 2020</h5>
-                        </div>
-                    </div>
-                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                        <h3 class="resume-title">Experience</h3>
-                        <div class="resume-item">
-                            <p><em>Hokenso Sdn Bhd (A subsidary of Hitachi eBworx), Selangor </em></p>
-                            <h4>Senior Full Stack Engineer</h4>
-                            <h5>April 2025 - Present</h5>
-                            <ul>
-                                <li>Participate in early requirement gathering.
-                                </li>
-                                <li>Provide guidance and suggestions to team members when facing difficulties.
-                                </li>
-                                <li>Provide consultation to address problems that were faced by clients.
-                                </li>
-                                <li>Manage development and testing resources and environments.
-                                </li>
-                                <li>Provide detailed code review feedback to team members.
-                                </li>
-                            </ul>
-                            <h4>Full Stack Engineer</h4>
-                            <h5>August 2023 - March 2025</h5>
-                            <ul>
-                                <li>Participate in coding, implementation, testing and support of custom insurance iOS solutions.
-                                </li>
-                                <li>Participate in a full System Development Life Cycle in the project.
-                                </li>
-                                <li>Provide support for every release to production, off-site and on-site in Singapore.
-                                </li>
-                                <li>Brainstorm for solutions and suggestions for post-release production issues.
-                                </li>
-                                <li>Enhance existing product features and micro-services to improve user experience.
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="resume-item">
-                            <p><em>RubySoft Sdn Bhd, Selangor </em></p>
-                            <h4>Full Stack Web Developer (Intern)</h4>
-                            <h5>December 2022 - March 2023</h5>
-                            <ul>
-                                <li>Applied the technical skills of HTML, CSS, PHP, Bootstrap, JavaScript and Wordpress.
-                                </li>
-                                <li>Experienced in designing and setting up CMS (Content Management System) for
-                                    websites.
-                                </li>
-                                <li>Trained critical thinking skills and problem solving skills such as designing a
-                                    database for the CMS of a website and finding ways to extract the data from the
-                                    database to display as the content in the website.
-                                </li>
-                                <li>Trained to work under pressure and improve time management skills by setting
-                                    priority on whichever project is due first and able multitask on multiple projects.
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="resume-item">
-                            <p><em>Pletaura and GuidingCode, Kuala Lumpur</em></p>
-                            <h4>Freelance Writer</h4>
-                            <h5>June 2022 - August 2023</h5>
-                            <ul>
-                                <li>Research on ways to solve issues or bugs that can be found on consumer-facing
-                                    applications.
-                                </li>
-                                <li>Write documentation on how to setup and use frameworks in detailed steps.</li>
-                                <li>Produce documentation that contains detailed solutions to solve issues.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section><!-- End Resume Section -->
-
-        <div class="container-fluid text-center" style="background-color: white;">
-            <div class="row">
-                <h1 class="title" data-aos="zoom-in">
-                    SKILLS</h1>
-            </div>
-            <div class="row skills">
-
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-html5"></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-php"></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-square-js"></i>
-                </div>
-
-            </div>
-            <div class="row skills">
-
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="simple-icons:mysql"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-python"></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-css3-alt"></i>
-                </div>
-
-            </div>
-            <div class="row skills">
-
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-java"></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="simple-icons:scala"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-bootstrap"></i>
-                </div>
-
-            </div>
-            <div class="row skills">
-
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="logos:flask"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="simple-icons:spacy"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-figma"></i>
-                </div>
-            </div>
-
-            <div class="row skills">
-
-
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="iconoir:adobe-photoshop"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i class="fa-brands fa-wordpress"></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="fontisto:angularjs"></iconify-icon></i>
-                </div>
-
-            </div>
-
-            <div class="row skills">
-
-
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="devicon-plain:kibana-wordmark"></iconify-icon></i>
-                </div>
-                <div class="col-4" data-aos="flip-up">
-                    <i><iconify-icon icon="simple-icons:apachecordova"></iconify-icon></i>
-                </div>
-
-            </div>
-
-        </div>
-        <div class="container-fluid text-center" style="background-color: white;">
-            <div class="row" data-aos="fade-up">
-                <div class="wrapper">
-                    <div class="profile">
-                        <div class="overlay">
-                            <div class="about d-flex flex-column">
-                                <h4>Adriel Peh Kim Wei</h4> <span>Senior Full Stack Engineer</span>
-                            </div>
-                            <ul class="social-icons">
-                                <a href="tel:+601112398198" style="text-decoration: none; color: red;">
-                                    <li><i class="fa-solid fa-phone"></i></li>
-                                </a>
-                                <a href="mailto:adrielpkw19@gmail.com?subject=Job%20Opportunity" target="_top"
-                                    style="text-decoration: none ; color: red;">
-                                    <li><i class="fa-solid fa-envelope"></i></li>
-                                </a>
-                                <a href="http://www.linkedin.com/in/peh-kim-wei-bb94a3228" target="_blank"
-                                    style="text-decoration: none; color: red;">
-                                    <li><i class="fa fa-linkedin"></i></li>
-                                </a>
-                                <a href="https://github.com/adrielpkw" target="_blank"
-                                    style="text-decoration: none; color: red;">
-                                    <li><i class="fa fa-github"></i></li>
-                                </a>
-                            </ul>
-                        </div>
-                    </div>
-                    <h1 class="contacttitle">CONTACT CARD</h1>
-
-                </div>
-            </div>
-
-        </div>
-
-
-    </div>
-    </div>
-    <button type="button" class="btn btn-danger btn-floating btn-lg" id="btn-back-to-top">
-        <i class="fas fa-arrow-up"></i>
+    <button type="button" class="theme" id="gameBtn" aria-pressed="false" data-i18n-aria="gm_btn_aria" aria-label="Game mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11.5" r="1"/><circle cx="18.5" cy="14" r="1"/></svg></button>
+    <button type="button" class="theme" id="themeBtn" aria-pressed="false" data-i18n-aria="theme_label" aria-label="Toggle dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
+  </nav>
+</header>
 
-</body>
-<footer style="text-align: center;">
-    <div style="padding: 20px 0px"> <i class="fa fa-copyright" aria-hidden="true"></i> Copyright Adriel Peh Kim Wei. All
-        Rights Reserved
+<main id="main">
+  <section class="wrap hero" id="top">
+    <div class="hero-text">
+      <p class="meta" data-i18n="hero_meta">Peh Kim Wei · Hitachi eBworx · Selangor, Malaysia</p>
+      <h1 data-i18n="hero_title">Senior Full Stack Engineer</h1>
+      <p class="lead" data-i18n="hero_sub">Java, Spring and React Native across insurance and financial applications, from requirements and architecture to deployment and production support. I lead migrations, mentor junior developers and use AI coding tools every day.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact" data-i18n="btn_contact">Get in touch</a>
+        <a class="btn ghost" href="assets/resume/resume.pdf" data-i18n="btn_resume">Download resume (PDF)</a>
+      </div>
+      <p class="small" data-i18n="avail">Open to roles in Malaysia, Singapore and Japan. Willing to relocate.</p>
     </div>
-</footer>
 
+    <section class="chat" id="ask" aria-labelledby="chatTitle">
+      <div class="chat-head">
+        <h2 id="chatTitle" data-i18n="chat_title">Ask about Kim Wei</h2>
+        <span class="small" data-i18n="chat_note">Resume and projects only</span>
+      </div>
+      <div class="chat-log" id="chatLog" role="log" aria-live="polite"></div>
+      <div class="chat-chips" id="chatChips">
+        <button type="button" class="chip-btn" data-q="a_ai" data-i18n="q_ai">How does he use AI tools?</button>
+        <button type="button" class="chip-btn" data-q="a_migration" data-i18n="q_migration">The migration project</button>
+        <button type="button" class="chip-btn" data-q="a_java" data-i18n="q_java">His Java experience</button>
+        <button type="button" class="chip-btn" data-q="a_avail" data-i18n="q_avail">Availability</button>
+      </div>
+      <form class="chat-form" id="chatForm" autocomplete="off">
+        <label class="sr" for="chatInput" data-i18n="chat_label">Your question</label>
+        <input id="chatInput" type="text" data-i18n-placeholder="chat_placeholder" placeholder="Ask a question" maxlength="200">
+        <button type="submit" class="btn dark" data-i18n="chat_send">Send</button>
+      </form>
+    </section>
+  </section>
+
+  <section class="wrap block player" id="player" aria-labelledby="plTitle">
+    <p class="pl-kicker pixel" data-i18n="pl_kicker">Player select</p>
+    <div class="pl-grid">
+      <div class="pl-card">
+        <p class="pixel pl-p1">P1</p><svg class="pl-emblem" viewBox="30 28 414 468" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M436 138 L307 211 L147 36 L39 488 L302 295 L425 395 L337 256 Z M180 171 L254 235 L153 298 Z"/></svg>
+        <div class="pl-stage"><div class="pl-coin" id="plChars"><canvas id="plCanvas" class="pl-canvas" width="80" height="112" role="img" aria-label=""></canvas></div><div class="pl-shadow" aria-hidden="true"></div></div>
+        <div class="pl-pick" role="group" data-i18n-aria="pl_pick" aria-label="Choose outfit"><button type="button" class="pl-opt pixel" data-char="0" aria-pressed="true" data-i18n="pl_v1">v1</button><button type="button" class="pl-opt pixel" data-char="1" aria-pressed="false" data-i18n="pl_v2">v2</button><button type="button" class="pl-opt pixel" data-char="2" aria-pressed="false" data-i18n="pl_v3">v3</button><button type="button" class="pl-opt pixel" data-char="3" aria-pressed="false" data-i18n="pl_v4">v4</button></div>
+      </div>
+      <div class="pl-info">
+        <h2 id="plTitle" class="pl-name pixel">Peh Kim Wei</h2>
+        <dl class="pl-stats">
+          <div><dt class="pixel" data-i18n="pl_class_k">Class</dt><dd data-i18n="pl_class_v">Senior Full Stack Engineer</dd></div>
+          <div><dt class="pixel" data-i18n="pl_guild_k">Guild</dt><dd>Hitachi eBworx</dd></div>
+          <div><dt class="pixel" data-i18n="pl_level_k">Level</dt><dd data-i18n="pl_level_v">3+ years of experience</dd></div>
+          <div><dt class="pixel" data-i18n="pl_base_k">Base</dt><dd data-i18n="pl_base_v">Selangor, Malaysia</dd></div>
+          <div><dt class="pixel" data-i18n="pl_weap_k">Main weapons</dt><dd>Java, Spring, React Native</dd></div>
+          <div><dt class="pixel" data-i18n="pl_items_k">Equipped AI</dt><dd>Claude Code, Microsoft Copilot, AWS Kiro</dd></div>
+        </dl>
+        <div class="pl-langs">
+          <p class="pixel pl-sub" data-i18n="pl_lang_k">Languages</p>
+          <ul>
+            <li><span data-i18n="pl_l_en">English, native</span><span class="bar" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></li>
+            <li><span data-i18n="pl_l_ms">Malay, native</span><span class="bar" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></li>
+            <li><span data-i18n="pl_l_zh">Chinese, native</span><span class="bar" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></li>
+            <li><span data-i18n="pl_l_ja">Japanese, learning (JLPT N5)</span><span class="bar" aria-hidden="true"><i class="seg on"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></span></li>
+          </ul>
+        </div>
+        <div class="pl-quests">
+          <div class="pl-quest done"><p class="pixel pl-sub" data-i18n="pl_qd_k">Quest complete</p><p data-i18n="pl_qd_v">Migrated an AngularJS financial module to React Native, April to November.</p></div>
+          <div class="pl-quest"><p class="pixel pl-sub" data-i18n="pl_qa_k">Quest in progress</p><p data-i18n="pl_qa_v">Passing the JLPT N5 exam.</p></div>
+          <div class="pl-quest"><p class="pixel pl-sub" data-i18n="pl_ql_k">Looking for</p><p data-i18n="pl_ql_v">A new party in Malaysia, Singapore or Japan. Willing to relocate.</p></div>
+        </div>
+        <a class="pl-start pixel" href="#work" data-i18n="pl_start">Press start: see experience</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="wrap block play" id="play" aria-labelledby="gmTitle">
+    <p class="pl-kicker pixel" data-i18n="gm_stage">Mission 01</p>
+    <h2 id="gmTitle" class="gm-title pixel" data-i18n="gm_title">Mini game: get to know Kim Wei</h2>
+    <div class="gm-wrap">
+      <div class="gm-stagebox gm-hub">
+        <canvas id="gmCanvas" class="gm-bg" width="1024" height="576" aria-hidden="true"></canvas>
+        <div class="gm-screen" id="gmScreen">
+          <div class="gm-bar-top">
+            <span class="pixel gm-kick" data-i18n="gm_missions">Missions</span>
+            <div class="gm-outfits" role="group" data-i18n-aria="gm_outfit_l" aria-label="Outfit">
+              <button type="button" class="gm-of" data-i="0" aria-pressed="false"><img src="assets/art/v1.png" alt="" data-i18n-aria="pl_v1" aria-label="Beach beanie"></button>
+              <button type="button" class="gm-of" data-i="1" aria-pressed="false"><img src="assets/art/v2.png" alt="" data-i18n-aria="pl_v2" aria-label="Souvenir jacket"></button>
+              <button type="button" class="gm-of" data-i="2" aria-pressed="false"><img src="assets/art/v3.png" alt="" data-i18n-aria="pl_v3" aria-label="Gala night"></button>
+              <button type="button" class="gm-of" data-i="3" aria-pressed="false"><img src="assets/art/v4.png" alt="" data-i18n-aria="pl_v4" aria-label="Leather jacket"></button>
+            </div>
+          </div>
+          <div class="gm-stages" id="gmHub">
+            <button type="button" class="gm-st" data-s="0"><span class="pixel gm-n">01</span><b data-i18n="gm_s1">Career</b><small data-i18n="gm_s1d">Who I am at work</small><em class="gm-state"></em></button>
+            <button type="button" class="gm-st" data-s="1"><span class="pixel gm-n">02</span><b data-i18n="gm_s2">Skills</b><small data-i18n="gm_s2d">Tools and languages</small><em class="gm-state"></em></button>
+            <button type="button" class="gm-st" data-s="2"><span class="pixel gm-n">03</span><b data-i18n="gm_s3">Hobbies</b><small data-i18n="gm_s3d">Meet the crew</small><em class="gm-state"></em></button>
+            <button type="button" class="gm-st gm-boss" data-s="3"><span class="pixel gm-n">04</span><b data-i18n="gm_s4">Final boss</b><small data-i18n="gm_s4d">Beat the recruiter</small><em class="gm-state"></em></button>
+          </div>
+          <div class="gm-quiz" id="gmQuiz" hidden>
+            <div class="gm-foe"><div class="gm-foe-ic pixel" aria-hidden="true">?</div><div class="gm-foe-m"><p class="pixel"><span data-i18n="gm_boss">Recruiter</span> <span id="gmHp">4 / 4</span></p><div class="gm-bar foe"><i id="barHp"></i></div></div></div>
+            <p class="gm-q" id="gmQ"></p>
+            <div class="gm-opts" id="gmOpts"></div>
+            <button type="button" class="gm-back" id="gmBack" data-i18n="gm_back">Back to stages</button>
+          </div>
+        </div>
+        <div class="gm-overlay" id="gmOverlay"><button type="button" class="pl-start pixel" id="gmStart" data-i18n="gm_start">Press start</button></div>
+        <div class="gm-dlg" id="gmDlg" role="dialog" aria-modal="false" aria-label="Dialogue" hidden>
+          <img class="gm-por gm-por-l" id="gmPorL" alt="" hidden>
+          <img class="gm-por gm-por-r" id="gmPorR" alt="" hidden>
+          <div class="gm-box">
+            <p class="gm-name pixel" id="gmDlgT"></p>
+            <p class="gm-text" id="gmDlgX" aria-hidden="true"></p>
+            <div class="gm-dlg-b"><button type="button" class="gm-next pixel" id="gmDlgOk">OK</button><button type="button" class="gm-next pixel" id="gmDlgAlt" hidden>Contact</button></div>
+          </div>
+          <p class="gm-live" id="gmLive" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="gm-status" id="gmStatus">
+        <img class="gm-stat-por" id="gmStatPor" alt="" hidden>
+        <div class="gm-st-main">
+          <p class="gm-st-name pixel"><span>Kim Wei</span><span data-i18n="gm_lv">Lv. 3</span></p>
+          <div class="gm-bars">
+            <div class="gm-row"><span class="pixel" data-i18n="gm_missions">Missions</span><div class="gm-bar"><i id="barFacts"></i></div><b id="valFacts">0 / 4</b></div>
+            <div class="gm-row"><span class="pixel" data-i18n="gm_cameos">Cameos</span><div class="gm-bar alt"><i id="barCam"></i></div><b id="valCam">0 / 4</b></div>
+          </div>
+        </div>
+        <div class="gm-st-side"><p class="gm-hint" id="gmHint"></p></div>
+      </div>
+    </div>
+    <p class="small" data-i18n="gm_help">Click or tap a blue tile to move. Arrow keys move the cursor, Enter confirms. Esc releases the keyboard.</p>
+  </section>
+
+  <section class="wrap block" id="work">
+    <p class="eyebrow" data-i18n="cs_label">Featured case study</p>
+    <h2 class="h-xl" data-i18n="cs_title">Rebuilding a financial storyboard module as a React Native micro-frontend</h2>
+    <p class="body-l" data-i18n="cs_text">For an insurance client (name withheld), I led the migration from AngularJS to React Native, including partial unification of the Singapore and Malaysia region modules and new UI designs built on the client's UI team library.</p>
+    <div class="tiles">
+      <div class="card"><p class="tile-v" data-i18n="t1v">Apr–Nov</p><p class="small" data-i18n="t1l">project timeline</p></div>
+      <div class="card"><p class="tile-v" data-i18n="t2v">SG + MY</p><p class="small" data-i18n="t2l">region modules partly unified</p></div>
+      <div class="card"><p class="tile-v" data-i18n="t3v">Hybrid</p><p class="small" data-i18n="t3l">Cordova and React Native coexisting in production</p></div>
+    </div>
+    <h3 class="h-md" data-i18n="ai_title">How I used AI</h3>
+    <div class="ai-grid">
+      <p><strong data-i18n="ai1t">Speed.</strong> <span data-i18n="ai1b">Some tasks took about two days instead of a week.</span></p>
+      <p><strong data-i18n="ai2t">Steering.</strong> <span data-i18n="ai2b">Steering files and prompt templates, written with PDPA requirements in place.</span></p>
+      <p><strong data-i18n="ai3t">Checking its work.</strong> <span data-i18n="ai3b">When the AI misread a task's scope, I had it re-read the functional documents and correct itself.</span></p>
+      <p><strong data-i18n="ai4t">Layered review.</strong> <span data-i18n="ai4b">An AI review agent first, then my own manual review, plus AI-generated unit tests.</span></p>
+    </div>
+  </section>
+
+  <section class="wrap block" id="projects">
+    <h2 class="h-lg" data-i18n="proj_title">Selected projects</h2>
+    <div class="two">
+      <article class="card pad">
+        <h3 class="h-md" data-i18n="p1t">Multilingual Airbnb Chatbot</h3>
+        <p class="body" data-i18n="p1d">Trained on Airbnb FAQs in English, Malay and Chinese with Support Vector Machine and Multinomial Naive Bayes models, served through a Flask REST API. Includes login and refund requests.</p>
+        <p class="small">Python · spaCy · Flask · JavaScript · PHP</p>
+        <a class="link" href="https://github.com/adrielpkw/airbnbchatbot" data-i18n="p1link">View on GitHub</a>
+      </article>
+      <article class="card pad">
+        <h3 class="h-md" data-i18n="p2t">Textarea Checker</h3>
+        <p class="body" data-i18n="p2d">Lets sellers upload Excel data and compare differences in customer SAPO tracking records.</p>
+        <p class="small">PHP</p>
+      </article>
+    </div>
+    <p class="small earlier"><span data-i18n="earlier">Earlier client websites:</span>
+      <a href="https://lfcreative.com.my">LF Creative</a> ·
+      <a href="https://lighthouse.coop.my">Lighthouse Berhad</a> ·
+      <a href="https://sreenevasan.com">Sreenevasan</a> ·
+      <a href="https://webpress.com.my">WebPress</a></p>
+  </section>
+
+  <section class="wrap block" id="skills">
+    <h2 class="h-lg" data-i18n="skills_title">Skills</h2>
+    <ul class="tags" aria-label="Skills">
+      <li>Java</li><li>Spring</li><li>MySQL</li><li>Python</li><li>React Native</li><li>AngularJS</li><li>JavaScript</li><li>Cordova</li><li>Bamboo · Jenkins · WebLogic</li>
+      <li class="ai-tag">Claude Code</li><li class="ai-tag">Microsoft Copilot</li><li class="ai-tag">AWS Kiro</li>
+    </ul>
+    <p class="body" data-i18n="edu">BSc Computer Science (Honours), Lancaster University at Sunway University · First Class, CGPA 3.71</p>
+  </section>
+
+  <section class="wrap block" id="languages">
+    <h2 class="h-lg" data-i18n="lang_title">Languages</h2>
+    <div class="four">
+      <div class="card pad-s"><h3 class="h-sm" data-i18n="l_en">English</h3><p class="status" data-i18n="native">Native</p></div>
+      <div class="card pad-s"><h3 class="h-sm" data-i18n="l_ms">Bahasa Malaysia</h3><p class="status" data-i18n="native">Native</p></div>
+      <div class="card pad-s"><h3 class="h-sm" data-i18n="l_zh">Chinese</h3><p class="status" data-i18n="native">Native</p></div>
+      <div class="card pad-s dashed"><h3 class="h-sm" data-i18n="l_ja">Japanese</h3><p class="status learning" data-i18n="learning">Learning, preparing for JLPT N5</p></div>
+    </div>
+  </section>
+
+
+  <section class="wrap block hobbies" id="hobbies" aria-labelledby="hbTitle">
+    <p class="pl-kicker pixel" data-i18n="hb_kicker">Off duty</p>
+    <h2 id="hbTitle" data-i18n="hb_title">Outside of code</h2>
+    <ul class="hb-grid">
+      <li><canvas class="spr" width="80" height="112" data-spr="c1" aria-hidden="true"></canvas><span data-i18n="hb_1">Live music</span></li>
+      <li><canvas class="spr" width="80" height="112" data-spr="c2" aria-hidden="true"></canvas><span data-i18n="hb_2">Giant robots</span></li>
+      <li><canvas class="spr" width="80" height="112" data-spr="c3" aria-hidden="true"></canvas><span data-i18n="hb_3">Hero shows</span></li>
+      <li><canvas class="spr" width="80" height="112" data-spr="c4" aria-hidden="true"></canvas><span data-i18n="hb_4">Armoured heroes</span></li>
+    </ul>
+    <p class="small" data-i18n="hb_note">In game mode, these four show up as cameos in the level.</p>
+  </section>
+
+  <section class="wrap block contact" id="contact">
+    <div>
+      <h2 class="h-xl" data-i18n="contact_title">Let's talk</h2>
+      <p class="body"><a href="mailto:adrielpkw19@gmail.com">adrielpkw19@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/peh-kim-wei-bb94a3228/">LinkedIn</a> ·
+        <a href="https://github.com/adrielpkw">GitHub</a></p>
+    </div>
+    <a class="btn dark" href="assets/resume/resume.pdf" data-i18n="btn_resume">Download resume (PDF)</a>
+  </section>
+</main>
+
+<footer class="wrap foot small">© 2026 Peh Kim Wei</footer>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="game.js"></script>
+</body>
 </html>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-<script>
-    AOS.init();
-</script>
-<script>
-    //Get the button
-    let mybutton = document.getElementById("btn-back-to-top");
-
-    // When the user scrolls down 20px from the top of the document, show the button
-    window.onscroll = function () {
-        scrollFunction();
-    };
-
-    function scrollFunction() {
-        if (
-            document.body.scrollTop > 20 ||
-            document.documentElement.scrollTop > 20
-        ) {
-            mybutton.style.display = "block";
-        } else {
-            mybutton.style.display = "none";
-        }
-    }
-    // When the user clicks on the button, scroll to the top of the document
-    mybutton.addEventListener("click", backToTop);
-
-    function backToTop() {
-        document.body.scrollTop = 0;
-        document.documentElement.scrollTop = 0;
-    }
-</script>
-<script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
