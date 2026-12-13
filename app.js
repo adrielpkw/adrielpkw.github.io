@@ -29,6 +29,9 @@
       var v = d[el.getAttribute('data-i18n')];
       if (v !== undefined) el.textContent = v;
     });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-resume]'), function (el) {
+      if (d.resume_file) el.setAttribute('href', d.resume_file);
+    });
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-placeholder]'), function (el) {
       var v = d[el.getAttribute('data-i18n-placeholder')];
       if (v !== undefined) el.setAttribute('placeholder', v);

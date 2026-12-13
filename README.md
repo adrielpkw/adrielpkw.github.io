@@ -10,7 +10,7 @@ Static site, no build step. Light and dark mode (follows the visitor's device, w
 
 ## Install on GitHub Pages
 1. In your repo `adrielpkw/adrielpkw.github.io`, replace `index.html` and `style.css` with these, and add `i18n.js` and `app.js` next to them.
-2. Replace `assets/resume/resume.pdf` with your new resume (export it from the resume doc as PDF). The site links to that exact path.
+2. Replace `assets/resume/resume.pdf` with your new resume (export it from the resume doc as PDF). The site links to that exact path. The Japanese page uses `assets/resume/resume-ja.pdf` instead; the file for each language is set by `resume_file` in `i18n.js`.
 3. Keep `assets/favicon.png`. The old `assets/portfolio/` screenshots are no longer used and can be deleted.
 4. Commit and push. Pages updates in a minute or two.
 
